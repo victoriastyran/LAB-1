@@ -1,0 +1,56 @@
+{
+  "personal": {
+    "firstName": "GARY T.",
+    "lastName": "WALTON",
+    "title": "GRAPHIC & WEB DESIGNER",
+    "phone": "+1-210-310-6688",
+    "email": "info@yourwebsite.com",
+    "address": "210p Prudence Street Lincoln Park, MI 48246",
+    "aboutMe": "Lorem ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+  },
+  "jobs": [
+    {
+      "title": "SENIOR WEB DESIGNER",
+      "company": "Creative Agency, Chicago",
+      "period": "2021–Present",
+      "description": "Lorem ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+    },
+    {
+      "title": "GRAPHIC DESIGNER",
+      "company": "Creative Market, United Kingdom",
+      "period": "2018–2021",
+      "description": "Lorem ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+    },
+    {
+      "title": "MARKETING MANAGER",
+      "company": "Marketing Agency, United Kingdom",
+      "period": "2015–2018",
+      "description": "Lorem ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+    },
+    {
+      "title": "JUNIOR WEB DESIGNER",
+      "company": "Creative Market, United Kingdom",
+      "period": "2012–2015",
+      "description": "Lorem ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+    }
+  ],
+  "skills": [
+    { "name": "Adobe Photoshop", "level": 90 },
+    { "name": "Adobe Illustrator", "level": 80 },
+    { "name": "Microsoft Word", "level": 95 },
+    { "name": "Microsoft Powerpoint", "level": 75 },
+    { "name": "HTML-5/CSS-3", "level": 85 }
+  ],
+  "hobbies": [
+    { "name": "Book Reading", "level": 95 },
+    { "name": "Travelling", "level": 85 },
+    { "name": "Playing Chess", "level": 75 },
+    { "name": "Painting", "level": 90 },
+    { "name": "Graphic Design", "level": 80 }
+  ],
+  "languages": [
+    { "name": "ENGLISH", "level": 95 },
+    { "name": "GERMAN", "level": 60 },
+    { "name": "SPANISH", "level": 45 }
+  ]
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1"> 
+    <title>Резюме - Gary T. Walton</title>
+    
+    <link rel="stylesheet" href="css/bootstrap.min.css"> 
+    <link rel="stylesheet" href="css/index.min.css"> 
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.css">
+
+</head>
+<body>
+    <main class="container-fluid resume-container">
+        
+        <header class="row g-0 align-items-start mb-4 p-4">
+    <div class="col-lg-7">
+        <h1 class="text-uppercase text-danger fw-bold display-4">GARY T. WALTON</h1>
+        <p class="h5 text-secondary">GRAPHIC & WEB DESIGNER</p> 
+    </div>
+    
+    <div class="col-lg-5 text-end">
+        
+        <div class="d-flex justify-content-end align-items-start">
+            
+            <ul class="contact-list me-3 mt-1">
+                <li class="text-secondary"><i class="bi bi-telephone-fill text-danger"></i><span id="person-phone"></span></li>
+                <li class="text-secondary"><i class="bi bi-envelope-fill text-danger"></i><span id="person-email"></span></li>
+                <li class="text-secondary"><i class="bi bi-geo-alt-fill text-danger"></i><span id="person-address"></span></li>
+            </ul>
+            
+            <div class="photo-placeholder rounded-circle" style="width: 100px; height: 100px;">
+            </div>
+        </div>
+    </div>
+</header>
+        
+        <section class="row g-0">
+            
+            <aside class="col-lg-5 p-4 sidebar-area">
+                
+                <div class="photo-container mb-4">
+                    <img src="imgs/profile-photo.png" alt="Фотографія Гарі Т. Уолтона" class="img-fluid profile-photo"> 
+                </div>
+                                
+                <article class="mb-4">
+                    <h2 class="text-uppercase text-danger pb-2">ABOUT ME</h2> 
+                    <p id="about-me-content" class="small text-secondary"></p> 
+                </article>
+                
+                <article class="mb-4">
+                    <h2 class="text-uppercase text-danger pb-2">REFERENCES</h2> 
+                    <p class="small mb-1 fw-bold">DARWIN B. MAGANA</p>
+                    <p class="small text-secondary mb-3">2853 Shobe Lane Monroe, CO</p>
+                    
+                    <p class="small mb-1 fw-bold">ROBERT J. BELVIN</p>
+                    <p class="small text-secondary mb-0">2433 Farifox Drive Newark, NJ</p>
+                </article>
+
+                <article class="mb-4">
+                    <h2 class="text-uppercase text-danger pb-2 d-flex justify-content-between align-items-center">
+                        SKILLS
+                        <i class="bi bi-chevron-down toggle-icon" data-bs-target="#skills-list"></i>
+                    </h2>
+                    <div id="skills-list" class="collapse show"> 
+                        <div id="skills-container"> 
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="mb-4">
+                    <h2 class="text-uppercase text-danger pb-2">HOBBIES</h2> 
+                    <div id="hobbies-container">
+                    </div>
+                </article>
+
+                <article class="mb-4">
+                    <h2 class="text-uppercase text-danger pb-2">LANGUAGES</h2> 
+                    <div id="languages-container" class="d-flex justify-content-start">
+                    </div>
+                </article>
+                
+            </aside>
+            
+            <section class="col-lg-7 p-4 content-area">
+                
+                <article class="mb-5">
+                    <h2 class="text-uppercase text-secondary pb-2 d-flex justify-content-between align-items-center">
+                        EDUCATION
+                        <i class="bi bi-chevron-down toggle-icon" data-bs-target="#education-list"></i>
+                    </h2>
+                    <div id="education-list" class="collapse show"> 
+                        <div class="edu-entry">
+                            <h5 class="text-secondary">STANFORD UNIVERSITY</h5>
+                            <p class="text-danger mb-1">MASTER DEGREE | 2021–2022</p>
+                            <p class="job-description">Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+                        </div>
+                         <div class="edu-entry">
+                            <h5 class="text-secondary">CHICAGO UNIVERSITY</h5>
+                            <p class="text-danger mb-1">BACHELOR DEGREE | 2017–2021</p>
+                            <p class="job-description">Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="mb-5">
+                    <h2 class="text-uppercase text-secondary pb-2 d-flex justify-content-between align-items-center">
+                        JOB EXPERIENCE
+                        <i class="bi bi-chevron-down toggle-icon" data-bs-target="#job-experience-list"></i>
+                    </h2>
+                    <div id="job-experience-list" class="collapse show">
+                        <div id="job-experience-container">
+                        </div>
+                    </div>
+                </article>
+                
+            </section>
+            
+        </section>
+
+    </main>
+
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/script.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+// app/scss/_variables.scss
+
+// 1. Змінні (Кольори та Відступи)
+$primary-color: #dc3545; 
+$secondary-color: #6c757d; 
+$photo-border-color: #f0f0f0;
+$spacing-unit: 1rem;
+$base-font-size: 16px;
+$sidebar-bg: #f7f7f7; 
+
+// 2. Міксін для заголовків досвіду
+@mixin job-heading($color) {
+    font-size: $base-font-size * 1.1;
+    font-weight: 600;
+    color: $color;
+    text-transform: uppercase;
+}
+
+// 3. Математична операція
+$sidebar-padding: $spacing-unit * 1.5;

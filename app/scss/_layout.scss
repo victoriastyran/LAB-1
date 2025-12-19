@@ -1,0 +1,46 @@
+// app/scss/_layout.scss
+
+.resume-container {
+    max-width: 1200px;
+    margin: 2*$spacing-unit auto; 
+    padding: 0;
+    background-color: white;
+
+    .row {
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        
+        .sidebar-area {
+            background-color: $sidebar-bg;
+            padding: $sidebar-padding;
+            
+            /* СТИЛІ ДЛЯ ЗАГОЛОВКІВ БІЧНОЇ ПАНЕЛІ (ABOUT ME, SKILLS...) */
+            article h2 {
+                position: relative;
+                margin-top: $spacing-unit;
+                border-bottom: 1px solid $secondary-color; 
+                padding-left: 15px;
+                padding-bottom: 0.5rem;
+                margin-bottom: 1.5rem; 
+                
+                /* ЧЕРВОНИЙ МАРКЕР-КОЛО */
+                &::before {
+                    content: '';
+                    display: block;
+                    width: 7px;
+                    height: 7px;
+                    background-color: $primary-color;
+                    position: absolute;
+                    left: 0; 
+                    top: 0.8rem;
+                    transform: translateY(-50%);
+                    z-index: 10;
+                    border-radius: 50%; 
+                }
+            }
+        }
+        
+        .content-area {
+            padding: $sidebar-padding;
+        }
+    }
+}

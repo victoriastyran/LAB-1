@@ -1,0 +1,102 @@
+// app/scss/_components.scss
+
+.photo-placeholder {
+    border: 3px solid $primary-color;
+    background-color: $photo-border-color;
+}
+
+/* Контактна інформація (зверху справа) */
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.85rem;
+    padding-left: 0;
+    list-style: none;
+    margin-bottom: 0;
+    li {
+        padding-left: 1rem;
+        position: relative;
+        margin-bottom: 0.5rem;
+        .bi {
+            position: absolute;
+            left: 0;
+            top: 0.2rem;
+        }
+        span {
+            font-size: 0.8rem;
+        }
+    }
+}
+
+/* Стилі для записів про роботу та освіту (КВАДРАТНІ МАРКЕРИ) */
+.job-entry, .edu-entry {
+    position: relative;
+    margin-bottom: 1.5rem;
+    padding-left: 20px;
+    
+    /* ЧЕРВОНИЙ КВАДРАТНИЙ маркер */
+    &::before {
+        content: '';
+        display: block;
+        width: 10px;
+        height: 10px;
+        background-color: $primary-color;
+        position: absolute;
+        left: 0; 
+        top: 0.2rem;
+        z-index: 10;
+        border-radius: 0; 
+    }
+    
+    h5 { 
+        @include job-heading($secondary-color); 
+        font-size: 0.95rem; 
+        margin-bottom: $spacing-unit / 4;
+    }
+    .text-danger { 
+        font-size: 0.9rem;
+        margin-bottom: $spacing-unit / 2;
+        font-weight: bold;
+    }
+    .job-description {
+        font-size: 0.9rem;
+        color: $secondary-color;
+    }
+}
+
+/* ЛР №4: Стилі для обробника collapse */
+.toggle-icon {
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+    font-size: 1.25rem;
+    color: $primary-color;
+}
+
+.toggle-icon.collapsed {
+    transform: rotate(-90deg);
+}
+
+/* Стилі для мов */
+.language-skill {
+    display: inline-block;
+    text-align: center;
+    margin-right: 1.5rem;
+    .progress-circle {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background-color: transparent;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        color: $primary-color;
+        border: 4px solid $primary-color; 
+        font-size: 0.8rem;
+    }
+    .lang-name {
+        font-size: 0.8rem;
+        margin-top: 0.2rem;
+        color: $secondary-color;
+    }
+}
